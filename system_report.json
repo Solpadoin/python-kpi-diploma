@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-03-29T08:29:06.148890",
+  "system_version": "SmartEnergy 1.0",
+  "author": "Батьківна Анастасія Іванівна",
+  "total_readings": 241,
+  "total_assessments": 241,
+  "sensor_count": 7,
+  "stability_metrics": {
+    "min": 55.67,
+    "max": 92.27,
+    "avg": 61.47,
+    "std": 9.25,
+    "stable_pct": 33.6,
+    "warning_pct": 66.4,
+    "critical_pct": 0.0
+  },
+  "parameter_trend": {
+    "trend_voltage": "стабільно",
+    "trend_solar": "стабільно",
+    "trend_load": "стабільно",
+    "volatility": 0.238,
+    "data_points": 50,
+    "avg_voltage": 216.67,
+    "avg_solar": 0.05,
+    "avg_load": 2.24
+  },
+  "current_alerts": [],
+  "control_actions": 1
+}
